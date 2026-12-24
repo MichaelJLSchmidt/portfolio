@@ -16,7 +16,13 @@ import { type Locale, localeHref, locales } from './i18n'
 import { requestLocale } from './request-locale'
 
 export type * from '@content/schema'
-export { aboutSectionKeys, caseStudySectionKeys, managementSectionKeys, thesisChapterKeys } from '@content/schema'
+export {
+  aboutSectionKeys,
+  caseSectionKeys,
+  caseStudySectionKeys,
+  managementSectionKeys,
+  thesisChapterKeys,
+} from '@content/schema'
 export { images } from '@content/index'
 export { cardNumber, fill, pad2 } from './format'
 
@@ -49,7 +55,10 @@ function validate(locale: Locale, content: Content, chrome: Chrome) {
   studies.forEach((c, i) => {
     expect(/^[a-z0-9-]+$/.test(c.slug), at(`invalid case-study slug "${c.slug}".`))
     expect(c.number === String(i + 1).padStart(2, '0'), at(`"${c.slug}".number must be "0${i + 1}".`))
-    count(`"${c.slug}".metrics`, c.metrics, 5)
+    expect(
+      c.metrics.length >= 3 && c.metrics.length <= 5,
+      at(`"${c.slug}".metrics must have three to five, found ${c.metrics.length}.`),
+    )
     count(`"${c.slug}".sections.decisions.items`, c.sections.decisions.items, 4)
     count(`"${c.slug}".sections.approach.steps`, c.sections.approach.steps, 4)
     const card = chrome.cardById(c.slug)

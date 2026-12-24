@@ -1,6 +1,6 @@
 # Illustrations
 
-Fifteen inline SVG drawings in one quiet, technical-drawing style (contract:
+Nineteen inline SVG drawings in one quiet, technical-drawing style (contract:
 `docs/contracts.md#illustrations`). Server components, no client JS, no animation of their own:
 every drawing renders fully drawn, and the Motion session's `draw` reveal animates it.
 
@@ -78,6 +78,10 @@ is checked from 280 px wide (a 320 px screen); horizontal layouts from 576 px (a
 | JourneyEmotionCurve | 960×360, steps across | 360×640, steps down |
 | CareerMatrix | 960×600, levels across | 360×540, levels down |
 | WorkshopGlyphs | 960×160, a row of four, names under the glyphs (from 448 px) | 360×320, two by two |
+| AudienceCards | 960×464, cards beside the form | 360×720, cards above the form |
+| SignoffPath | 960×456, before \| after | 360×808, before above after |
+| NavigationCompare | 960×400, three panels | 360×860, panels stacked |
+| LeadHandover | 960×440, time across | 360×620, time down |
 | ContributionLoop, TeamConstellation, WeekRing | 560×560 / 640×640 / 560×560, one layout | – |
 | DiscardedCard | 132×184, plain | – |
 | ProjectTypeGlyph, WorkshopGlyph | 48×48 / 64×64, plain, for 20–32 px | – |
@@ -96,6 +100,10 @@ props are optional; the defaults are the brief's values.
 | AdoptionBars | `teams` (12), `adopted` (9), `labels` `{ adopted, notYet }` | 3 |
 | ServiceBlueprint | `lanes` (Resident, Online service, Municipality, Residents' registry, Tax administration), `touchpoints` (lane per before-touchpoint: 2, 3, 2, 4, 1), `labels` `{ before, after }` | 4 |
 | JourneyEmotionCurve | `steps` (8, dip at "Tell tax office"), `scores` (−2…+2 per step; the lowest is ringed) | 4 |
+| AudienceCards | `groups` `{ name, note }[]` (6), `shared` | 3 |
+| SignoffPath | `lanes` (5), `labels` `{ before, after, again, joint }` | 4 |
+| NavigationCompare | `options` `{ name, note }[]` (3, the last one is the chosen one) | one per option |
+| LeadHandover | `steps` (5), `labels` `{ from, to }`; a principle, no values | 4 |
 | TeamConstellation | `squads` `{ label?, size }[]` (A 4, B 3, C 5), `lead` | 1 lead, then one per squad |
 | WeekRing | `days` (Mon–Fri), `rituals` `{ label, days, at? }[]` (Planning, 1:1s, Critique, Demo), `daily` (Stand-up), `dailyNote` | 1 days, 2 daily, then one per ritual |
 | CareerMatrix | `levels` (4), `tracks` (3), `path` `[level, track][]` | 3 |

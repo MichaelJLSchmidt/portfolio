@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { DetailPage } from '@/components/detail-page'
 import { Picture } from '@/components/picture'
-import { caseStudySectionKeys, contentFor, getContent } from '@/lib/content'
+import { caseSectionKeys, contentFor, getContent } from '@/lib/content'
 import { heroSizes } from '@/lib/hero-images'
 import { pageAlternates } from '@/lib/metadata'
 import { asLocale, setRequestLocale } from '@/lib/request-locale'
@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 /**
  * A case study: the hero continues the played card, MetaPairs and the
- * Scoreboard, then 01 Context … 09 Next on the Spread grid, Minimap at the
+ * Scoreboard, then its numbered sections, 01 Context to Next, on the Spread grid, Minimap at the
  * right edge. One template for all three cases.
  */
 export default async function CaseStudyPage({ params }: Props) {
@@ -48,7 +48,7 @@ export default async function CaseStudyPage({ params }: Props) {
     label: labels[k],
     value: study.meta[k],
   }))
-  const sections = caseStudySectionKeys.map((key) => ({ id: key, label: study.sections[key].label }))
+  const sections = caseSectionKeys(study.sections).map((key) => ({ id: key, label: study.sections[key]!.label }))
   return (
     <DetailPage
       card={card}

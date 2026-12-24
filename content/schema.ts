@@ -220,19 +220,27 @@ export type SectionCopy = {
   caption?: string
 }
 
-/** Case-study sections in reading order: 01 Context … 09 Next. */
+/**
+ * Case-study sections in reading order. `handover` and `ai` are optional; the sections a case has
+ * are numbered without gaps (caseSectionKeys).
+ */
 export const caseStudySectionKeys = [
   'context',
   'problem',
   'role',
   'approach',
   'decisions',
+  'handover',
   'artefacts',
+  'ai',
   'outcomes',
   'differently',
   'next',
 ] as const
 export type CaseStudySectionKey = (typeof caseStudySectionKeys)[number]
+
+/** The sections a case study has, in reading order. */
+export const caseSectionKeys = (sections: CaseStudySections) => caseStudySectionKeys.filter((key) => sections[key])
 
 export type ApproachStep = { title: string; body: Paragraph }
 
@@ -244,7 +252,12 @@ export type CaseStudySections = {
   /** Exactly four steps. */
   approach: SectionCopy & { steps: ApproachStep[] }
   decisions: SectionCopy & { items: Decisions }
+  /** How responsibility moved on to the team. */
+  handover?: SectionCopy
+  /** The section's illustration (if any) runs wide above the gallery; `items` may be empty. */
   artefacts: SectionCopy & { items: Artefact[] }
+  /** What part AI played, and where it would help today. */
+  ai?: SectionCopy
   outcomes: SectionCopy & { items?: string[] }
   differently: SectionCopy & { items?: string[] }
   /** The next card. `card` defaults to the next one in hand order. */
@@ -266,7 +279,7 @@ export type CaseStudy = {
   statement?: string
   heroImage: ImageId
   meta: CaseStudyMeta
-  /** Scoreboard: exactly five. */
+  /** Scoreboard: three to five. */
   metrics: Metric[]
   sections: CaseStudySections
 }
@@ -444,6 +457,19 @@ export type IllustrationCopy = {
   WorkshopGlyphs: IllustrationText
   /** One glyph per workshop format on Management. */
   WorkshopGlyph: Record<WorkshopMethod, IllustrationText>
+  /** Six audiences around one shared form. */
+  AudienceCards: IllustrationText & { groups: { name: string; note: string }[]; shared: string }
+  /** A decision's way through five roles, before and after a joint sign-off. */
+  SignoffPath: IllustrationText & {
+    lanes: string[]
+    labels: { before: string; after: string; again: string; joint: string }
+  }
+  /** Three ways to navigate a long form; the last one is the chosen one. */
+  NavigationCompare: IllustrationText & {
+    options: [{ name: string; note: string }, { name: string; note: string }, { name: string; note: string }]
+  }
+  /** One lead steps back while the next one takes over. */
+  LeadHandover: IllustrationText & { steps: string[]; labels: { from: string; to: string } }
   DiscardedCard: IllustrationText
 }
 
