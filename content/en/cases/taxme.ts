@@ -6,22 +6,22 @@ export const taxme: CaseStudy = {
   number: '01',
   identity: 'ember',
   label: 'TaxMe',
-  title: 'Establishing UX where the role was new',
-  statement: 'Decisions had to fit into the sprint.',
+  title: 'TaxMe redesign',
+  statement: 'Many decisions came too late for the sprint.',
   heroImage: 'team-of-teams-hero',
   summary:
-    'As UX lead, I defined how UX, the project team and the tax administration work together. At first, many decisions missed the sprint. Later, only a few did (estimate). I then handed the lead over to my team member.',
+    'UX lead for the new tax return of the Canton of Bern. Responsible for concept, user research, design system and the collaboration with the client.',
   meta: {
     client: 'Tax administration of the Canton of Bern',
     timeframe: 'August 2023 to January 2026',
     role: 'UX lead',
-    team: '2 UX designers (including me), around 15 people in development including the product owner, business analysis on the client side',
-    type: 'Tax return for individuals, in progress, not live yet',
+    team: '2 UX designers, around 15 people in development',
+    type: 'Web application, project ongoing, not live yet',
   },
   metrics: [
     { value: '4.7', unit: 'out of 5', label: 'Satisfaction in the tests (CSAT, not representative)' },
-    { value: '~20', label: 'Test participants, critical users on purpose' },
-    { value: '~15', label: 'People in development, plus 2 in UX' },
+    { value: '~20', label: 'Test participants, mostly critical users' },
+    { value: '1–2', label: 'Open decisions per sprint, at first far more (estimate)' },
   ],
   sections: {
     context: {
@@ -31,27 +31,26 @@ export const taxme: CaseStudy = {
       illustration: 'AudienceCards',
       caption: 'Placeholder. Project images will follow once approved.',
       body: [
-        'TaxMe is meant for every taxpayer in the Canton of Bern. Students file a small tax return and know little about taxes. Families declare property, and older people are often less practised with digital tools. Fiduciaries know the tool inside out and mainly want to be fast.',
-        'The tax administration wanted fewer support requests and less manual rework. That takes better data, so that more of it can be checked automatically. The law set a limit: some entries have to be made deliberately. Simply copying last year is not enough.',
-        'The current solution is ours as well. It has aged, both in usability and in technology. I was part of the core team from the tender in August 2023. We won the contract at the end of January 2024 and started the concept phase in July 2024.',
+        'TaxMe is the tax return of the Canton of Bern. The current version has aged, both in usability and in technology, and is being rebuilt. It has to work for students who know little about taxes as well as for fiduciaries who mainly want to be fast.',
+        'The tax administration wants fewer support requests and less manual rework. That takes better data that can be checked automatically. Simply copying last year is not enough: the law requires some entries to be made deliberately.',
       ],
     },
     problem: {
       label: 'Problem',
-      title: 'Decisions had to fit into the sprint',
+      title: 'Many decisions came too late for the sprint',
       body: [
-        'Working with UX was new for the tax administration and the project team. Common project methods such as Hermes do not include UX as a role. There was also a problem of pace: we worked in two-week sprints, and sign-offs took longer. Every solution went through business analysis, UX, communications, the product owner and testing before it reached the specification.',
+        'UX was new to the tax administration and the project team. Project methods such as Hermes do not include the role. Every solution went through business analysis, UX, communications, the product owner and testing. For two-week sprints, that sometimes took too long.',
       ],
     },
     role: {
       label: 'My role',
-      title: 'What I owned and what I did not',
+      title: 'UX lead in the core team',
       body: [],
       owned: [
         'Collaboration between UX, the project team and the client',
         'Concept, user research and usability tests',
         'Design system in Figma',
-        'Developing my team member up to the handover',
+        'Developing my team member into the lead',
       ],
       notOwned: [
         'Tax terms and help texts (tax administration)',
@@ -61,26 +60,24 @@ export const taxme: CaseStudy = {
     },
     approach: {
       label: 'Collaboration',
-      title: 'Collaboration, improved sprint by sprint',
+      title: 'Shorter paths for decisions',
       illustration: 'SignoffPath',
-      body: [
-        'We tried out the collaboration concept over several sprints, reflected on it and adjusted it. We did not measure the effect. The project team felt it clearly, also in their satisfaction.',
-      ],
+      body: ['I created a concept for how we work together. We tried it out over several sprints and adjusted it.'],
       steps: [
         {
           title: 'Clear decision paths',
-          body: 'It was defined which body decides what. This also gave project management certainty about where the effort goes.',
+          body: 'It was defined which body decides what.',
         },
         {
           title: 'Business analysis in the sign-offs',
-          body: 'One person from business analysis took part directly. The second round afterwards was no longer needed.',
+          body: 'One person from business analysis took part directly. The second round was no longer needed.',
         },
         {
           title: 'The right roles in each meeting',
-          body: 'Those who needed to know were in the meeting, without creating too much overhead.',
+          body: 'For every meeting, it was clear who needed to be there.',
         },
         {
-          title: 'Making UX visible',
+          title: 'Results for everyone',
           body: 'After each program increment (SAFe), we presented results to the whole tax administration, for example from the usability tests.',
         },
       ],
@@ -91,56 +88,50 @@ export const taxme: CaseStudy = {
       body: [],
       items: [
         {
-          decision: 'Help texts belong to those who maintain them',
+          decision: 'The tax administration maintains the help texts itself',
           chose:
-            'We kept the existing texts and set up a tool that lets the tax administration revise them on its own, without a deployment.',
-          tradeOff: 'This meant giving up some control over usability.',
-          why: 'The solution also has to work once the project is over.',
+            'We kept the existing texts and opted for a tool that lets the tax administration change them without a deployment.',
+          tradeOff: 'Less control over the usability of the texts.',
+          why: 'The solution also has to work after the project.',
         },
         {
-          decision: 'The navigation shows only what matters now',
-          chose:
-            'From the third level on, you see only the subform and get back with one click. Optional parts are marked.',
-          tradeOff:
-            'On mobile, the first version was repeatedly overlooked in the tests. We reworked it several times.',
-          why: 'A tree over four levels and a breadcrumb on its own both failed because of the long page titles.',
+          decision: 'The navigation shows only the current part',
+          chose: 'From the third level on, only the subform is visible. One click leads back.',
+          tradeOff: 'On mobile, the first version was overlooked in the tests. We reworked it several times.',
+          why: 'The tree and the breadcrumb failed because of the long page titles.',
         },
         {
-          decision: 'Backing style guide deviations with tests',
-          chose: "We deliberately deviated from the canton's style guide where the application needs something else.",
+          decision: 'Deviating from the style guide where necessary',
+          chose: "We deliberately deviated from the canton's style guide.",
           tradeOff: 'We had to justify every deviation to the client with test results.',
           why: 'The style guide is made for information pages, not for a complex web application.',
         },
         {
-          decision: 'Testing with the most critical users',
-          chose:
-            'For the tests with around 20 people, we invited those who had rated the current tool critically in the TaxMe surveys.',
-          tradeOff: 'The selection is not representative. That also applies to the satisfaction score of 4.7 out of 5.',
-          why: 'The tax administration was not allowed to pay for participation. Through the surveys we still reached people who knew exactly what bothers them.',
+          decision: 'Testing with critical users',
+          chose: 'We mainly invited people who had rated TaxMe critically in surveys.',
+          tradeOff: 'The results are not representative.',
+          why: 'The tax administration is not allowed to pay test participants. Recruiting through a provider was therefore not possible.',
         },
       ],
     },
     handover: {
       label: 'Handover',
-      title: 'From lead to supporting role',
+      title: 'Handing over the lead step by step',
       illustration: 'LeadHandover',
       body: [
-        'At the beginning, my team member supported me and reviewed my work. I took him along to meetings, gradually handed over more tasks and reviewed his results. Later he presented his topics himself, as their owner.',
-        'Step by step, I moved into the supporting role. He could make his own decisions and mistakes, and we learned from them together. It was important to me that his confidence grew steadily.',
+        'I gradually handed more tasks to my team member and reviewed his results. He could make his own decisions and mistakes, and we learned from them together. In January 2026, he took over the lead.',
       ],
     },
     artefacts: {
       label: 'Artefacts',
-      title: 'Three ways through the same form',
+      title: 'Three versions of the navigation',
       illustration: 'NavigationCompare',
-      body: [
-        'The form has up to four navigation levels, and most of the sub-items concern only a few people. We used a content inventory to shorten the navigation. The long page titles showed which solution holds up.',
-      ],
+      body: ['The form has up to four navigation levels. Most of the sub-items concern only a few people.'],
       items: [
         {
           title: 'Design system and accessibility',
           caption:
-            "Based on the style guide, we built a design system in Figma and supported the development of the components in Storybook. Accessibility was mandatory. Our work revealed gaps in the canton's current style guide. We did not run accessibility tests of our own. We recommended an audit by Access for all.",
+            "The design system in Figma is based on the canton's style guide. We supported the development of the components in Storybook. Accessibility was mandatory, and our work revealed gaps in the style guide. We did not run accessibility tests of our own, but recommended an audit by Access for all.",
         },
       ],
     },
@@ -148,7 +139,7 @@ export const taxme: CaseStudy = {
       label: 'AI in the project',
       title: 'AI was not allowed',
       body: [
-        'At the time, we had no model that was acceptable under data protection law. With a compliant model, I would use AI today for data analysis, visualisations and automated analyses.',
+        'No model that complied with data protection was available. With such a model, I would use AI today for data analysis and visualisations.',
       ],
     },
     outcomes: {
@@ -156,19 +147,17 @@ export const taxme: CaseStudy = {
       title: 'Status at the handover in January 2026',
       body: [],
       items: [
-        'Collaboration: At first, only 1 to 2 decisions per sprint were made in time. Later, only 1 to 2 remained open (estimate).',
-        'Satisfaction in the tests: an average CSAT of 4.7 out of 5 with around 20 people, not representative.',
-        'Tax return: most of it was specified.',
-        'Team: my team member took over the lead.',
+        'Only 1 to 2 decisions per sprint remained open. At first, only 1 to 2 were made in time (estimate).',
+        'Most of the tax return was specified.',
+        'My team member took over the lead.',
       ],
-      note: 'Whether support requests go down will only show after the launch. There is a rough concept for measuring it later.',
+      note: 'The project is ongoing. Whether support requests go down will show after the launch.',
     },
     differently: {
       label: 'Looking back',
       title: 'What I would do differently',
       body: [
-        'Even an agile project needs a certain clarity before it starts. We tried to get there with a big picture, but for some topics it did not go far enough. Today I would define more precisely what has to be in place before implementation begins.',
-        'If UX and development start at the same time, development waits for specifications. Then there is no time for good user research. How much concept work is needed before agile implementation is one of the most interesting questions in my work.',
+        'I would define more precisely what has to be in place before implementation begins. For some topics, our big picture did not go far enough. If UX and development start at the same time, development waits for specifications and there is no time for user research.',
       ],
     },
     next: { label: 'Next', title: 'Next case', card: 'shared-foundations' },

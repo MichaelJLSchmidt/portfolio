@@ -20,11 +20,11 @@ export const hand: HandContent = {
   } satisfies Record<HandCardId, string>,
   cards: {
     taxme: {
-      title: 'Establishing UX where the role was new',
-      type: 'TaxMe',
+      title: 'TaxMe redesign',
+      type: 'Tax return',
       year: '2023–2026',
-      inspect: 'The new tax return for the Canton of Bern, from the tender to handing over the lead.',
-      tapLine: 'Handed in January 2026: the lead, not the tax return.',
+      inspect: 'UX lead for the new tax return of the Canton of Bern, until the handover in January 2026.',
+      tapLine: 'The project is ongoing and not live yet.',
       facts: [
         { label: 'Role', value: 'UX lead' },
         { label: 'Period', value: '2023–2026' },

@@ -6,22 +6,22 @@ export const taxme: CaseStudy = {
   number: '01',
   identity: 'ember',
   label: 'TaxMe',
-  title: 'UX verankert, wo UX als Rolle neu war',
-  statement: 'Entscheide mussten in den Sprint passen.',
+  title: 'TaxMe Redesign',
+  statement: 'Viele Entscheide kamen zu spät für den Sprint.',
   heroImage: 'team-of-teams-hero',
   summary:
-    'Als UX Lead habe ich geregelt, wie UX, Projektteam und Steuerverwaltung zusammenarbeiten. Zu Beginn verpassten viele Entscheide den Sprint, später nur noch einzelne (Schätzung). Den Lead habe ich danach an meinen Mitarbeiter übergeben.',
+    'UX Lead für die neue Steuererklärung des Kantons Bern. Verantwortlich für Konzept, User Research, Design System und die Zusammenarbeit mit dem Kunden.',
   meta: {
     client: 'Steuerverwaltung des Kantons Bern',
     timeframe: 'August 2023 bis Januar 2026',
     role: 'UX Lead',
-    team: '2 UX Designer (mit mir), rund 15 Personen in der Entwicklung inklusive Product Owner, Business Analyse beim Kunden',
-    type: 'Steuererklärung für natürliche Personen, in Arbeit, noch nicht live',
+    team: '2 UX Designer, rund 15 Personen in der Entwicklung',
+    type: 'Web-Applikation, Projekt läuft, noch nicht live',
   },
   metrics: [
     { value: '4,7', unit: 'von 5', label: 'Zufriedenheit in den Tests (CSAT, nicht repräsentativ)' },
-    { value: '~20', label: 'Testpersonen, gezielt kritische Nutzende' },
-    { value: '~15', label: 'Personen in der Entwicklung, dazu 2 in UX' },
+    { value: '~20', label: 'Testpersonen, vor allem kritische Nutzende' },
+    { value: '1–2', label: 'offene Entscheide pro Sprint, zu Beginn deutlich mehr (Schätzung)' },
   ],
   sections: {
     context: {
@@ -31,27 +31,26 @@ export const taxme: CaseStudy = {
       illustration: 'AudienceCards',
       caption: 'Platzhalter. Bilder aus dem Projekt folgen nach der Freigabe.',
       body: [
-        'TaxMe ist für alle Steuerpflichtigen im Kanton Bern gedacht. Studierende füllen eine kleine Steuererklärung aus und haben kaum Steuerwissen. Familien deklarieren Immobilien, ältere Menschen sind digital oft weniger geübt. Treuhänder kennen das Tool in- und auswendig und wollen vor allem schnell sein.',
-        'Das Ziel der Steuerverwaltung waren weniger Supportanfragen und weniger manuelle Nachbearbeitung. Dafür müssen die Angaben besser werden, damit sich mehr automatisch prüfen lässt. Eine Grenze setzte das Gesetz: Angaben müssen teilweise bewusst gemacht werden. Einfach das Vorjahr zu kopieren, reicht nicht.',
-        'Schon die heutige Lösung stammt von uns. Sie ist in die Jahre gekommen, in der Bedienung wie in der Technik. Ich war ab der Ausschreibung im August 2023 im Kernteam. Ende Januar 2024 kam der Zuschlag, im Juli 2024 starteten wir mit der Konzeptphase.',
+        'TaxMe ist die Steuererklärung des Kantons Bern. Die heutige Version ist in Bedienung und Technik in die Jahre gekommen und wird neu gebaut. Sie muss für Studierende ohne Steuerwissen genauso funktionieren wie für Treuhänder, die vor allem schnell sein wollen.',
+        'Die Steuerverwaltung will weniger Supportanfragen und weniger manuelle Nachbearbeitung. Dafür braucht es bessere Angaben, die sich automatisch prüfen lassen. Das Vorjahr einfach zu kopieren, reicht nicht: Das Gesetz verlangt, dass gewisse Angaben bewusst gemacht werden.',
       ],
     },
     problem: {
       label: 'Problem',
-      title: 'Entscheide mussten in den Sprint passen',
+      title: 'Viele Entscheide kamen zu spät für den Sprint',
       body: [
-        'Für die Steuerverwaltung und das Projektteam war die Zusammenarbeit mit UX neu. In den gängigen Projektmethoden wie Hermes kommt UX als Rolle nicht vor. Dazu kam ein Taktproblem: Wir arbeiteten in Sprints von zwei Wochen, die Abnahmen dauerten länger. Jede Lösung ging durch Business Analyse, UX, Kommunikation, Product Owner und Test, bevor sie in der Spezifikation landete.',
+        'Für Steuerverwaltung und Projektteam war UX neu. Projektmethoden wie Hermes kennen die Rolle nicht. Jede Lösung ging durch Business Analyse, UX, Kommunikation, Product Owner und Test. Für Sprints von zwei Wochen dauerte das teilweise zu lange.',
       ],
     },
     role: {
       label: 'Meine Rolle',
-      title: 'Was ich verantwortet habe und was nicht',
+      title: 'UX Lead im Kernteam',
       body: [],
       owned: [
         'Zusammenarbeit zwischen UX, Projektteam und Kunde',
         'Konzept, User Research und Usability Tests',
         'Design System in Figma',
-        'Aufbau meines Mitarbeiters bis zur Übergabe',
+        'Aufbau meines Mitarbeiters zum Lead',
       ],
       notOwned: [
         'Steuerbegriffe und Hilfetexte (Steuerverwaltung)',
@@ -62,26 +61,26 @@ export const taxme: CaseStudy = {
     approach: {
       label: 'Zusammenarbeit',
       illustration: 'SignoffPath',
-      title: 'Zusammenarbeit, Sprint für Sprint verbessert',
+      title: 'Kürzere Wege für Entscheide',
       body: [
-        'Wir haben das Konzept über mehrere Sprints ausprobiert, reflektiert und angepasst. Gemessen haben wir die Wirkung nicht. Im Projektteam war sie stark spürbar, auch in der Zufriedenheit.',
+        'Ich habe ein Konzept für die Zusammenarbeit erstellt. Wir haben es über mehrere Sprints ausprobiert und angepasst.',
       ],
       steps: [
         {
           title: 'Klare Entscheidungswege',
-          body: 'Es war definiert, welches Gremium was entscheidet. Das gab auch der Projektleitung Sicherheit, wohin der Aufwand fliesst.',
+          body: 'Es war definiert, welches Gremium was entscheidet.',
         },
         {
           title: 'Business Analyse in den Abnahmen',
-          body: 'Eine Person aus der Business Analyse war direkt dabei. Die zweite Runde danach fiel weg.',
+          body: 'Eine Person aus der Business Analyse war direkt dabei. Die zweite Runde fiel weg.',
         },
         {
           title: 'Die richtigen Rollen pro Meeting',
-          body: 'Wer informiert sein musste, sass im Termin, ohne dass der Overhead zu gross wurde.',
+          body: 'Für jedes Meeting war geklärt, wer dabei sein muss.',
         },
         {
-          title: 'UX sichtbar gemacht',
-          body: 'Nach jedem Program Increment (SAFe) haben wir der ganzen Steuerverwaltung Ergebnisse gezeigt, zum Beispiel aus den Usability Tests.',
+          title: 'Ergebnisse für alle',
+          body: 'Nach jedem Program Increment (SAFe) haben wir der ganzen Steuerverwaltung Ergebnisse gezeigt, etwa aus den Usability Tests.',
         },
       ],
     },
@@ -91,56 +90,50 @@ export const taxme: CaseStudy = {
       body: [],
       items: [
         {
-          decision: 'Hilfetexte gehören denen, die sie pflegen',
+          decision: 'Die Steuerverwaltung pflegt die Hilfetexte selbst',
           chose:
-            'Wir haben die bestehenden Texte übernommen und auf ein Tool gesetzt, mit dem die Steuerverwaltung sie selbst überarbeitet, ohne Deploy.',
-          tradeOff: 'Damit haben wir einen Teil der Kontrolle über die Usability abgegeben.',
-          why: 'Die Lösung muss auch funktionieren, wenn das Projekt vorbei ist.',
+            'Wir haben die bestehenden Texte übernommen und auf ein Tool gesetzt, mit dem die Steuerverwaltung sie ohne Deploy anpasst.',
+          tradeOff: 'Weniger Kontrolle über die Usability der Texte.',
+          why: 'Die Lösung muss auch nach dem Projekt funktionieren.',
         },
         {
-          decision: 'Die Navigation zeigt nur, was gerade zählt',
-          chose:
-            'Ab der dritten Stufe sieht man nur noch das Unterformular und kommt mit einem Klick zurück. Optionales ist gekennzeichnet.',
-          tradeOff:
-            'Auf Mobile wurde die erste Variante in den Tests immer wieder übersehen. Wir haben sie mehrmals überarbeitet.',
-          why: 'Ein Baum über vier Stufen und eine Breadcrumb allein scheiterten an den langen Seitentiteln.',
+          decision: 'Die Navigation zeigt nur den aktuellen Teil',
+          chose: 'Ab der dritten Stufe ist nur noch das Unterformular sichtbar. Ein Klick führt zurück.',
+          tradeOff: 'Auf Mobile wurde die erste Variante in den Tests übersehen. Wir haben sie mehrmals überarbeitet.',
+          why: 'Baum und Breadcrumb scheiterten an den langen Seitentiteln.',
         },
         {
-          decision: 'Abweichungen vom Styleguide mit Tests begründen',
-          chose: 'Wir sind gezielt vom Styleguide des Kantons abgewichen, wo die Applikation etwas anderes braucht.',
+          decision: 'Vom Styleguide abweichen, wo es nötig ist',
+          chose: 'Wir sind gezielt vom Styleguide des Kantons abgewichen.',
           tradeOff: 'Jede Abweichung mussten wir beim Kunden mit Testergebnissen begründen.',
           why: 'Der Styleguide ist für Informationsseiten gemacht, nicht für eine komplexe Web-Applikation.',
         },
         {
-          decision: 'Mit den kritischsten Nutzenden testen',
-          chose:
-            'Für die Tests mit rund 20 Personen haben wir gezielt Leute eingeladen, die das heutige Tool in den TaxMe-Umfragen kritisch beurteilt hatten.',
-          tradeOff: 'Die Auswahl ist nicht repräsentativ. Das gilt auch für die Zufriedenheit von 4,7 von 5.',
-          why: 'Die Steuerverwaltung durfte für die Teilnahme nichts bezahlen. Über die Umfragen kamen wir trotzdem an Leute, die genau wussten, was sie stört.',
+          decision: 'Mit kritischen Nutzenden testen',
+          chose: 'Wir haben vor allem Leute eingeladen, die TaxMe in Umfragen kritisch beurteilt hatten.',
+          tradeOff: 'Die Ergebnisse sind nicht repräsentativ.',
+          why: 'Die Steuerverwaltung darf Testpersonen nicht bezahlen. Eine Rekrutierung über Anbieter ging darum nicht.',
         },
       ],
     },
     handover: {
       label: 'Übergabe',
-      title: 'Vom Lead in die unterstützende Rolle',
+      title: 'Den Lead schrittweise übergeben',
       illustration: 'LeadHandover',
       body: [
-        'Am Anfang hat mein Mitarbeiter mich unterstützt und meine Arbeit reviewt. Ich habe ihn an Meetings mitgenommen, ihm schrittweise mehr Aufgaben übergeben und seine Ergebnisse reviewt. Später hat er seine Themen als Owner selbst präsentiert.',
-        'So bin ich immer mehr in die unterstützende Rolle gerutscht. Er konnte selbst entscheiden und Fehler machen, und wir haben gemeinsam daraus gelernt. Mir war wichtig, dass sein Selbstvertrauen Schritt für Schritt wächst.',
+        'Ich habe meinem Mitarbeiter nach und nach mehr Aufgaben übergeben und seine Ergebnisse reviewt. Er konnte selbst entscheiden und Fehler machen, daraus haben wir gemeinsam gelernt. Im Januar 2026 hat er den Lead übernommen.',
       ],
     },
     artefacts: {
       label: 'Artefakte',
-      title: 'Drei Wege durch dasselbe Formular',
+      title: 'Drei Varianten der Navigation',
       illustration: 'NavigationCompare',
-      body: [
-        'Das Formular hat bis zu vier Navigationsstufen, und die meisten Unterpunkte betreffen nur wenige. Mit einem Content-Inventar haben wir die Navigation gekürzt. An den langen Seitentiteln zeigte sich, welche Lösung trägt.',
-      ],
+      body: ['Das Formular hat bis zu vier Navigationsstufen. Die meisten Unterpunkte betreffen nur wenige Personen.'],
       items: [
         {
           title: 'Design System und Accessibility',
           caption:
-            'Auf Basis des Styleguides haben wir in Figma ein Design System aufgebaut und die Entwicklung der Components in Storybook unterstützt. Accessibility war Pflicht. Unsere Arbeit hat dabei Lücken im heutigen kantonalen Styleguide aufgedeckt. Eigene Accessibility-Tests haben wir nicht durchgeführt. Empfohlen haben wir eine Prüfung durch Access for all.',
+            'Das Design System in Figma basiert auf dem Styleguide des Kantons. Die Entwicklung der Components in Storybook haben wir unterstützt. Accessibility war Pflicht, und unsere Arbeit hat Lücken im Styleguide aufgedeckt. Eigene Accessibility-Tests haben wir nicht durchgeführt, sondern eine Prüfung durch Access for all empfohlen.',
         },
       ],
     },
@@ -148,7 +141,7 @@ export const taxme: CaseStudy = {
       label: 'KI im Projekt',
       title: 'KI war untersagt',
       body: [
-        'Ein datenschutzrechtlich vertretbares Modell stand uns damals nicht zur Verfügung. Mit einem datenschutzkonformen Modell würde ich KI heute für Datenanalyse, Visualisierungen und automatisierte Analysen einsetzen.',
+        'Ein datenschutzkonformes Modell stand nicht zur Verfügung. Mit einem solchen Modell würde ich KI heute für Datenanalysen und Visualisierungen einsetzen.',
       ],
     },
     outcomes: {
@@ -156,19 +149,17 @@ export const taxme: CaseStudy = {
       title: 'Stand bei der Übergabe im Januar 2026',
       body: [],
       items: [
-        'Zusammenarbeit: Zu Beginn schafften es pro Sprint nur 1 bis 2 Entscheide rechtzeitig, später blieben nur noch 1 bis 2 offen (Schätzung).',
-        'Zufriedenheit in den Tests: CSAT von durchschnittlich 4,7 von 5 bei rund 20 Personen, nicht repräsentativ.',
-        'Deklaration: Der Grossteil war spezifiziert.',
-        'Team: Mein Mitarbeiter hat den Lead übernommen.',
+        'Pro Sprint blieben noch 1 bis 2 Entscheide offen. Zu Beginn waren nur 1 bis 2 rechtzeitig (Schätzung).',
+        'Der Grossteil der Deklaration war spezifiziert.',
+        'Mein Mitarbeiter hat den Lead übernommen.',
       ],
-      note: 'Ob die Supportanfragen sinken, zeigt sich erst nach dem Go-live. Für die spätere Messung gibt es ein Grobkonzept.',
+      note: 'Das Projekt läuft weiter. Ob die Supportanfragen sinken, zeigt sich nach dem Go-live.',
     },
     differently: {
       label: 'Rückblick',
       title: 'Was ich anders machen würde',
       body: [
-        'Auch ein agiles Projekt braucht vor dem Start eine gewisse Klarheit. Wir haben das mit einem Big Picture versucht, bei einzelnen Themen ging es zu wenig weit. Heute würde ich genauer festlegen, was stehen muss, bevor die Umsetzung beginnt.',
-        'Beginnen UX und Entwicklung gleichzeitig, wartet die Entwicklung auf Spezifikationen. Dann fehlt die Zeit für guten User Research. Wie viel Konzeption es vor der agilen Umsetzung braucht, ist für mich eine der spannendsten Fragen in meiner Arbeit.',
+        'Ich würde genauer festlegen, was stehen muss, bevor die Umsetzung beginnt. Unser Big Picture ging bei einzelnen Themen zu wenig weit. Starten UX und Entwicklung gleichzeitig, wartet die Entwicklung auf Spezifikationen, und für User Research fehlt die Zeit.',
       ],
     },
     next: { label: 'Weiter', title: 'Nächstes Projekt', card: 'shared-foundations' },
