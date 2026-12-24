@@ -390,7 +390,7 @@
   }
 }
 
-/* ---------- Scoreboard: 5 up / 2 up, mono digits, label under the value ---------- */
+/* ---------- Scoreboard: 3 or 5 up / 2 up, mono digits, label under the value ---------- */
 .scoreboard {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -447,6 +447,9 @@
 @media (min-width: 1024px) {
   .scoreboard {
     grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .scoreboard[data-count='3'] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .scoreboard-item:first-child:nth-last-child(odd) {
     grid-column: auto;

@@ -52,6 +52,10 @@ export const illustrationNames = [
   'CareerMatrix',
   'WorkshopGlyphs',
   'ProjectTypeGlyph',
+  'AudienceCards',
+  'SignoffPath',
+  'NavigationCompare',
+  'LeadHandover',
   'DiscardedCard',
 ] as const
 export type IllustrationName = (typeof illustrationNames)[number]

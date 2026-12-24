@@ -105,6 +105,43 @@ export const illustrations: IllustrationCopy = {
       description: 'Workshop-Methode Fishbowl: ein innerer Kreis aus vier Stühlen in einem Ring von Zuhörenden.',
     },
   },
+  AudienceCards: {
+    title: 'Sechs Zielgruppen, ein Formular',
+    description: 'Sechs gleich grosse Karten, je eine pro Zielgruppe. Alle führen zum selben Formular in der Mitte.',
+    groups: [
+      { name: 'Studierende', note: 'Kurzes Formular' },
+      { name: 'Einzelpersonen', note: 'Einfache Situation' },
+      { name: 'Familien', note: 'Mehr Angaben' },
+      { name: 'Pensionierte', note: 'Digital teils weniger geübt' },
+      { name: 'Selbstständige', note: 'Eigene Firma' },
+      { name: 'Fachleute', note: 'Wollen Tempo' },
+    ],
+    shared: 'Ein Formular',
+  },
+  SignoffPath: {
+    title: 'Der Weg eines Entscheids, vorher und nachher',
+    description:
+      'Fünf Rollen als Bahnen. Vorher geht ein Entscheid nach der Abnahme zurück in eine zweite Runde. Nachher nehmen die ersten drei Rollen gemeinsam ab, die zweite Runde fällt weg.',
+    lanes: ['Business Analyse', 'UX', 'Abnahme', 'Product Owner', 'Test'],
+    labels: { before: 'Vorher', after: 'Nachher', again: 'Zweite Runde', joint: 'Gemeinsam' },
+  },
+  NavigationCompare: {
+    title: 'Drei Wege durch ein langes Formular',
+    description:
+      'Ein Baum über vier Stufen, in dem lange Titel umbrechen. Eine Breadcrumb, in der sie gekürzt werden. Und die gewählte Lösung, die nur den offenen Teil und einen Weg zurück zeigt.',
+    options: [
+      { name: 'Baum', note: 'Titel brechen um' },
+      { name: 'Breadcrumb', note: 'Titel werden gekürzt' },
+      { name: 'Gewählt', note: 'Nur der offene Teil, ein Klick zurück' },
+    ],
+  },
+  LeadHandover: {
+    title: 'Übergabe eines Leads',
+    description:
+      'Zwei Linien über die Zeit, die sich kreuzen: Die eine Person tritt zurück, die andere übernimmt. Ein Prinzip, keine Messung.',
+    steps: ['Mitnehmen', 'Aufgaben übergeben', 'Ergebnisse reviewen', 'Präsentieren lassen', 'Unterstützen'],
+    labels: { from: 'Ich', to: 'Mein Mitarbeiter' },
+  },
   DiscardedCard: {
     title: 'Eine abgeworfene Karte',
     description: 'Eine einzelne Spielkarte, verdeckt, auf der Rückseite eine gerahmte Raute.',

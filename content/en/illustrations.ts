@@ -103,6 +103,43 @@ export const illustrations: IllustrationCopy = {
       description: 'Workshop method Fishbowl: an inner circle of four seats inside a ring of listeners.',
     },
   },
+  AudienceCards: {
+    title: 'Six audiences, one form',
+    description: 'Six cards of the same size, one per audience. All of them lead to the same form in the middle.',
+    groups: [
+      { name: 'Students', note: 'Short form' },
+      { name: 'Individuals', note: 'Simple situation' },
+      { name: 'Families', note: 'More to declare' },
+      { name: 'Retirees', note: 'Some with less digital practice' },
+      { name: 'Self-employed', note: 'Own business' },
+      { name: 'Professionals', note: 'Want speed' },
+    ],
+    shared: 'One form',
+  },
+  SignoffPath: {
+    title: 'The way of a decision, before and after',
+    description:
+      'Five roles as lanes. Before, a decision goes back into a second round after sign-off. After, the first three roles sign off together and the second round is gone.',
+    lanes: ['Business analysis', 'UX', 'Sign-off', 'Product owner', 'Testing'],
+    labels: { before: 'Before', after: 'After', again: 'Second round', joint: 'Together' },
+  },
+  NavigationCompare: {
+    title: 'Three ways through a long form',
+    description:
+      'A tree over four levels, where long titles break. A breadcrumb, where they are cut. And the chosen solution, which shows only the open part and one way back.',
+    options: [
+      { name: 'Tree', note: 'Long titles break' },
+      { name: 'Breadcrumb', note: 'Long titles are cut' },
+      { name: 'Chosen', note: 'Only the open part, one click back' },
+    ],
+  },
+  LeadHandover: {
+    title: 'Handing over a lead',
+    description:
+      'Two lines over time that cross: one person steps back while the other takes over. A principle, not a measurement.',
+    steps: ['Take along', 'Hand over tasks', 'Review results', 'Let them present', 'Support'],
+    labels: { from: 'Me', to: 'My team member' },
+  },
   DiscardedCard: {
     title: 'A discarded card',
     description: 'A single playing card lying face down, its back showing a framed diamond.',

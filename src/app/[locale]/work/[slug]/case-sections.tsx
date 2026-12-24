@@ -12,14 +12,14 @@ import {
   type ContentIllustration,
   type IllustrationCopy,
   type Management,
-  caseStudySectionKeys,
+  caseSectionKeys,
   getContent,
   pad2,
 } from '@/lib/content'
 import { cx } from '@/lib/cx'
 
 /*
- * Sections 01 Context … 09 Next of one case study. Every section is its own
+ * The numbered sections of one case study, 01 Context to Next (optional: handover, ai). Every section is its own
  * .spread-grid (Section); blocks inside are placed on the twelve columns:
  *
  *   col-content   columns 4–11 (the reading column)
@@ -27,8 +27,7 @@ import { cx } from '@/lib/cx'
  *   col-wide      columns 1–12 (stages, the gallery)
  *   col-full      edge to edge (OffsetImage: anchored to the content column, toward one edge)
  *
- * Every chapter 01–08 opens with its outlined numeral (NumeralBreaker); 09 Next
- * has none. Below 1024 px everything stacks in source order.
+ * Every chapter opens with its outlined numeral (NumeralBreaker), except Next. Below 1024 px everything stacks in source order.
  */
 
 type Placement = Partial<Record<CaseStudySectionKey, ContentIllustration>>
@@ -36,9 +35,9 @@ type Placement = Partial<Record<CaseStudySectionKey, ContentIllustration>>
 /** Section illustrations, where the content puts them (any section may hold one: SectionCopy.illustration). */
 function placement(study: CaseStudy): Placement {
   const placed: Placement = {}
-  for (const key of caseStudySectionKeys) {
+  for (const key of caseSectionKeys(study.sections)) {
     const section = study.sections[key]
-    if ('illustration' in section && section.illustration) placed[key] = section.illustration
+    if (section && 'illustration' in section && section.illustration) placed[key] = section.illustration
   }
   return placed
 }
@@ -53,7 +52,9 @@ const space: Record<CaseStudySectionKey, 's' | 'm' | 'l'> = {
   role: 'l',
   approach: 'l',
   decisions: 'l',
+  handover: 'l',
   artefacts: 'l',
+  ai: 'l',
   outcomes: 'l',
   differently: 'l',
   next: 'l',
@@ -145,7 +146,8 @@ function slot(i: number, n: number) {
   return second || lone ? 'd' : 'c'
 }
 
-function Gallery({ items, drawings }: { items: Artefact[]; drawings: Drawings }) {
+function Gallery({ items, number, drawings }: { items: Artefact[]; number: number; drawings: Drawings }) {
+  const prefix = pad2(number)
   return (
     <ul className="artefacts col-wide">
       {items.map((a, k) => (
@@ -168,14 +170,14 @@ function Gallery({ items, drawings }: { items: Artefact[]; drawings: Drawings })
             {a.image || a.illustration ? (
               <figcaption className="artefact-caption">
                 <span className="t-label">
-                  <span className="artefact-number">06.{k + 1}</span> {a.title}
+                  <span className="artefact-number">{`${prefix}.${k + 1}`}</span> {a.title}
                 </span>
                 {a.caption && <span className="artefact-text t-body">{a.caption}</span>}
               </figcaption>
             ) : (
               // A text card (no image, no drawing): set as a document of its own, never an empty frame.
               <Reveal as="figcaption" kind="block" className="artefact-caption artefact-card">
-                <span className="artefact-card-number t-label">06.{k + 1}</span>
+                <span className="artefact-card-number t-label">{`${prefix}.${k + 1}`}</span>
                 <span className="artefact-card-title t-h3">{a.title}</span>
                 {a.caption && <span className="artefact-text t-body">{a.caption}</span>}
               </Reveal>
@@ -187,17 +189,19 @@ function Gallery({ items, drawings }: { items: Artefact[]; drawings: Drawings })
   )
 }
 
-/** Sections 01 Context … 09 Next of one case study, on the Spread grid. */
+/** The sections of one case study, on the Spread grid. */
 export async function CaseSections({ study }: { study: CaseStudy }) {
   const { site, management, illustrations: copy } = await getContent()
   const drawings: Drawings = { copy, growth: management.growth }
   const s = study.sections
   const fig = placement(study)
+  const keys = caseSectionKeys(s)
+  const number = (key: CaseStudySectionKey) => keys.indexOf(key) + 1
   const head = (key: CaseStudySectionKey) => ({
     id: key,
-    number: caseStudySectionKeys.indexOf(key) + 1,
-    label: s[key].label,
-    title: s[key].title,
+    number: number(key),
+    label: s[key]!.label,
+    title: s[key]!.title,
     space: space[key],
   })
 
@@ -299,14 +303,33 @@ export async function CaseSections({ study }: { study: CaseStudy }) {
         <Note>{s.decisions.note}</Note>
       </Section>
 
-      {/* 06 Artefacts: asymmetric gallery (7 + 5, then 4 + 8). */}
-      <Section {...head('artefacts')} breaker pin={1 + (hasBody(s.artefacts) ? 1 : 0)}>
+      {/* Handover (optional): how responsibility moved on, with its drawing. */}
+      {s.handover && (
+        <Section {...head('handover')} breaker pin={1 + (hasBody(s.handover) ? 1 : 0) + (fig.handover ? 1 : 0)}>
+          <Body body={s.handover.body} list={s.handover.list} className="col-content" />
+          <Note>{s.handover.note}</Note>
+          {fig.handover && <Figure name={fig.handover} id="handover" className="cols-4-12" copy={copy} />}
+        </Section>
+      )}
+
+      {/* Artefacts: an optional wide drawing, then an asymmetric gallery (7 + 5, then 4 + 8). */}
+      <Section {...head('artefacts')} breaker pin={1 + (hasBody(s.artefacts) ? 1 : 0) + (fig.artefacts ? 1 : 0)}>
         <Body body={s.artefacts.body} list={s.artefacts.list} className="col-content" />
         <Note>{s.artefacts.note}</Note>
-        {gallery.length > 0 && <Gallery items={gallery} drawings={drawings} />}
+        {fig.artefacts && <Figure name={fig.artefacts} id="artefacts" className="cols-4-12" copy={copy} />}
+        {gallery.length > 0 && <Gallery items={gallery} number={number('artefacts')} drawings={drawings} />}
       </Section>
 
-      {/* 07 Outcomes */}
+      {/* AI (optional): what part it played. */}
+      {s.ai && (
+        <Section {...head('ai')} breaker pin={1 + (hasBody(s.ai) ? 1 : 0) + (fig.ai ? 1 : 0)}>
+          <Body body={s.ai.body} list={s.ai.list} className="col-content" />
+          <Note>{s.ai.note}</Note>
+          {fig.ai && <Figure name={fig.ai} id="ai" className="cols-4-12" copy={copy} />}
+        </Section>
+      )}
+
+      {/* Outcomes */}
       <Section
         {...head('outcomes')}
         breaker
@@ -327,7 +350,7 @@ export async function CaseSections({ study }: { study: CaseStudy }) {
         {fig.outcomes && <Figure name={fig.outcomes} id="outcomes" className="cols-4-12" copy={copy} />}
       </Section>
 
-      {/* 08 What I'd do differently: lead size under a rule in the case accent. */}
+      {/* What I'd do differently: lead size under a rule in the case accent. */}
       <Section {...head('differently')} breaker pin={3 + (s.differently.items?.length ? 1 : 0)}>
         <Reveal as="hr" kind="rule" className="accent-rule col-content" />
         <div className="differently-body cols-4-10">
@@ -347,7 +370,7 @@ export async function CaseSections({ study }: { study: CaseStudy }) {
         <Note>{s.differently.note}</Note>
       </Section>
 
-      {/* 09 Next: the next card, played from here. */}
+      {/* Next: the next card, played from here. */}
       <Section {...head('next')} pin={2}>
         <NextProject current={study.slug} next={s.next.card} className="col-content" />
       </Section>

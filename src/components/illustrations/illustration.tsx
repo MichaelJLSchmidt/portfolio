@@ -1,13 +1,17 @@
 import type { ComponentType } from 'react'
 import type { IllustrationCopy } from '@content/schema'
 import { AdoptionBars } from './adoption-bars'
+import { AudienceCards } from './audience-cards'
 import { CareerMatrix } from './career-matrix'
 import { ContributionLoop } from './contribution-loop'
 import { DesignSystemLayers } from './design-system-layers'
 import { DiscardedCard } from './discarded-card'
 import { IntakeBeforeAfter } from './intake-before-after'
 import { JourneyEmotionCurve } from './journey-emotion-curve'
+import { LeadHandover } from './lead-handover'
+import { NavigationCompare } from './navigation-compare'
 import { ServiceBlueprint } from './service-blueprint'
+import { SignoffPath } from './signoff-path'
 import { TeamConstellation } from './team-constellation'
 import { TeamGrowthTimeline } from './team-growth-timeline'
 import type { ContentIllustration, IllustrationProps } from './types'
@@ -27,6 +31,10 @@ export const illustrations: Record<ContentIllustration, ComponentType<Illustrati
   WeekRing,
   CareerMatrix,
   WorkshopGlyphs,
+  AudienceCards,
+  SignoffPath,
+  NavigationCompare,
+  LeadHandover,
   DiscardedCard,
 }
 
