@@ -145,6 +145,6 @@ export const frontDoor: CaseStudy = {
         'We tested with too few people who move rarely and under stress — older residents, people separating, people under guardianship. They surfaced late, during rollout, and forced a redesign of the "who moves with you" step. Next time I would recruit for life situations, not demographics, from the first round. I would also open the feedback channel for counter staff on day one of the pilot, not in week six.',
       ],
     },
-    next: { label: 'Next', title: 'Next case', card: 'team-of-teams' },
+    next: { label: 'Next', title: 'Next case', card: 'taxme' },
   },
 }

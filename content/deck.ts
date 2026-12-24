@@ -10,12 +10,12 @@
 import type { Identity } from './schema'
 
 /** The four cards, in hand order: the three case studies, then Management. */
-export const order = ['team-of-teams', 'shared-foundations', 'front-door', 'management'] as const
+export const order = ['taxme', 'shared-foundations', 'front-door', 'management'] as const
 
 export type HandCardId = (typeof order)[number]
 
 export const identity = {
-  'team-of-teams': 'ember',
+  taxme: 'ember',
   'shared-foundations': 'tide',
   'front-door': 'grove',
   management: 'saffron',

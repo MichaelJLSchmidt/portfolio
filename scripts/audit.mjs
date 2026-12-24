@@ -17,7 +17,7 @@ const flag = (name) =>
 const motion = flag('motion') ?? 'full'
 const paths = [
   '/',
-  '/work/team-of-teams/',
+  '/work/taxme/',
   '/work/shared-foundations/',
   '/work/front-door/',
   '/about/',

@@ -87,7 +87,7 @@ reports no position; its return type stays `{ active: boolean }`.
 **D6. Content.** Case sections 02–04 are `problem`, `role` (with `owned` / `notOwned`) and
 `approach` (with four `steps`). Each More projects item carries its `projectType` (`form`, `map`,
 `dashboard`, `portal`, `calendar`, `checklist`), which selects its ProjectTypeGlyph. Each case
-study has three to five metrics. The slugs stay `team-of-teams` (case 01, ember),
+study has three to five metrics. The slugs stay `taxme` (case 01, ember),
 `shared-foundations` (case 02, tide) and `front-door` (case 03, grove). The fixed counts are
 checked at build time in `src/lib/content.ts`.
 
@@ -1568,10 +1568,10 @@ section, I15) and the pages.
 | `AdoptionBars` | 960×400 / 360×380 | Allmend design system, 07 Outcomes |
 | `JourneyEmotionCurve` | 960×360 / 360×640 | Moving house, once (case 03), 02 Problem |
 | `ServiceBlueprint` | 1200×560 / 360×780 | Moving house, once, 04 Approach (`vertical`, sticky) |
-| `AudienceCards` | 960×464 / 360×720 | not placed yet (made for 01 Context) |
-| `SignoffPath` | 960×456 / 360×808 | not placed yet (made for 04 Approach) |
-| `NavigationCompare` | 960×400 / 360×860 | not placed yet (made for Artefacts, wide) |
-| `LeadHandover` | 960×440 / 360×620 | not placed yet (made for Handover) |
+| `AudienceCards` | 960×464 / 360×720 | `taxme`, 01 Context |
+| `SignoffPath` | 960×456 / 360×808 | `taxme`, 04 Approach |
+| `NavigationCompare` | 960×400 / 360×860 | `taxme`, Artefacts, wide |
+| `LeadHandover` | 960×440 / 360×620 | `taxme`, Handover |
 | `TeamConstellation` | 640×640 | Management, hero frame |
 | `WeekRing` | 560×560 | Management, 03 Rituals (the content's weekly rituals) |
 | `CareerMatrix` | 960×600 / 360×540 | Management, 05 Growth (`axes={false}`, HTML axis labels); Building the team, 06 Artefacts ("Career framework", Management's levels and dimensions, D8) |
@@ -1721,7 +1721,7 @@ Spread grid (D9).
 | --- | --- | --- | --- |
 | `/` (root) | written by `scripts/i18n-pages.mjs` | ink ground | no page: an inline script picks the language and replaces the URL with `/<locale>/`; without JavaScript, links to both (L4) |
 | `/<locale>/` | `src/app/[locale]/page.tsx` | ink | one screen (H1): `FirstLoadSequence` around label, title, role, intro, "What I bring to the table", hint; IdleHint egg; no footer; clears the fan |
-| `/<locale>/work/[slug]` (`team-of-teams`, `shared-foundations`, `front-door`) | `src/app/[locale]/work/[slug]/page.tsx`, `case-sections.tsx` | ember / tide / grove | `DetailPage`: hero (`[data-hero-target]` frame with the priority hero picture + `.hero-drift`, display h1, summary) + MetaPairs + Scoreboard; sections via `Section`, numbered in reading order (handover and ai only where a case has them) (01 context + OffsetImage with caption; 02 problem opens with the statement (`data-breaker`); 03 owned / not owned; 04 four steps + sticky vertical drawing; 05 DealRow (deal scene, face up); 06 artefact gallery (drawings, photos, text cards); 07 outcomes; 08 differently; 09 NextProject); a NumeralBreaker on 01–08; Minimap |
+| `/<locale>/work/[slug]` (`taxme`, `shared-foundations`, `front-door`) | `src/app/[locale]/work/[slug]/page.tsx`, `case-sections.tsx` | ember / tide / grove | `DetailPage`: hero (`[data-hero-target]` frame with the priority hero picture + `.hero-drift`, display h1, summary) + MetaPairs + Scoreboard; sections via `Section`, numbered in reading order (handover and ai only where a case has them) (01 context + OffsetImage with caption; 02 problem opens with the statement (`data-breaker`); 03 owned / not owned; 04 four steps + sticky vertical drawing; 05 DealRow (deal scene, face up); 06 artefact gallery (drawings, photos, text cards); 07 outcomes; 08 differently; 09 NextProject); a NumeralBreaker on 01–08; Minimap |
 | `/<locale>/management` | `src/app/[locale]/management/page.tsx` | saffron | `DetailPage`: hero (TeamConstellation) + "How I lead" + lead + card facts; 01 principles (+ OffsetImage), 02 team (structure pinned), 03 rituals (WeekRing), 04 hiring (drawn connector), 05 growth (CareerMatrix + HTML axes), 06 workshops (WorkshopRow with a WorkshopGlyph per format on a subgrid, workshop draw, + OffsetImage), 07 metrics (Scoreboard); NextProject; Minimap |
 | `/<locale>/about` | `src/app/[locale]/about/page.tsx` | glacier, over the contour layer (B1) | hero (title, lead, the portrait photo, A1); 01 story (+ OffsetImage), 02 timeline (two lanes on one year axis, the Master's card links to the thesis, R7), 03 how I work (four face-up cards, A3), 04 tcg (+ OffsetImage), 05 roots (+ OffsetImage), 06 "What's on the table" (five cards), 07 projects (plain list, count and closing lines), 08 contact (`#contact`); the footer adds the photo credits and the terrain credit (a link; also along the left edge from 1024) |
 | `/<locale>/about/thesis` | `src/app/[locale]/about/thesis/page.tsx` | glacier, over the table field in the glacier tint (not the contour map; R8) | the case-study template: `ThesisHero` (eyebrow, the Master's card grown in the `[data-hero-target]` frame, display h1, subtitle), the one-line answer, five MetaPairs, a four-value Scoreboard; chapters 01–08 (`thesisChapterKeys`) with drawn numerals, leads, five drawings (`src/components/illustrations/thesis/`), three marked screenshot slots (`ImageSlot`), a dealt row of four insights; Q1 / Q2 answers, next steps, reflection; a link back to About's `#timeline`; Minimap |

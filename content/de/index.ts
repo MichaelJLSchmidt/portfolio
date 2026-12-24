@@ -14,7 +14,7 @@
 import type { Content } from '../schema'
 import { frontDoor } from './cases/front-door'
 import { sharedFoundations } from './cases/shared-foundations'
-import { teamOfTeams } from './cases/team-of-teams'
+import { taxme } from './cases/taxme'
 import { coffeeEgg, hand } from './hand'
 import { imageAlt } from './images'
 import { illustrations } from './illustrations'
@@ -30,7 +30,7 @@ export const content = {
   site,
   hand,
   home,
-  caseStudies: [teamOfTeams, sharedFoundations, frontDoor],
+  caseStudies: [taxme, sharedFoundations, frontDoor],
   management,
   about,
   thesis,

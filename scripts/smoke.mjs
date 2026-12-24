@@ -331,8 +331,8 @@ async function tableSuite(browser, device) {
 
   // Play.
   const playCard = device === 'phone' ? page.tap.bind(page) : page.click.bind(page)
-  await playCard('.hand-fan .hand-card[data-play="team-of-teams"]')
-  await page.waitForURL(/team-of-teams/, { timeout: 4000 })
+  await playCard('.hand-fan .hand-card[data-play="taxme"]')
+  await page.waitForURL(/taxme/, { timeout: 4000 })
   await wait(page, 1400)
   let vts = await page.evaluate(() => window.__vts)
   check(
@@ -357,10 +357,10 @@ async function tableSuite(browser, device) {
     (await page.locator('header [data-slot-mode="back"]').count()) === 1 &&
       (await page.locator('header [data-slot-mode="back"]').textContent()).includes(site.header.back),
   )
-  check('play: title announced', (await live(page)).includes(cardTitle('team-of-teams')))
+  check('play: title announced', (await live(page)).includes(cardTitle('taxme')))
   check(
     'play: ghost in the open slot',
-    (await page.locator('.hand-card[data-play="team-of-teams"] .hand-ghost').count()) === 1,
+    (await page.locator('.hand-card[data-play="taxme"] .hand-ghost').count()) === 1,
   )
   const ember = await regionColour(page, sky)
   check('play: field is the card colour (ember)', ember[0] > ember[1] + 10 && ember[0] > ember[2] + 10, `${ember}`)
@@ -384,7 +384,7 @@ async function tableSuite(browser, device) {
       rail.nav === hand.labels.nav &&
         rail.links.length === 4 &&
         rail.links.every((l) => l.h >= 44 && l.w >= 80 && l.touch === 'manipulation') &&
-        rail.current === 'team-of-teams' &&
+        rail.current === 'taxme' &&
         rail.popovers === 0,
       JSON.stringify(rail),
     )
@@ -445,7 +445,7 @@ async function tableSuite(browser, device) {
   const back = await regionColour(page, sky)
   check('browser back: field follows the route (grove)', back[1] > back[0], `${back}`)
   await page.goBack()
-  await page.waitForURL(/team-of-teams/, { timeout: 4000 })
+  await page.waitForURL(/taxme/, { timeout: 4000 })
   await wait(page, 1500)
   const back2 = await regionColour(page, sky)
   check(
@@ -880,7 +880,7 @@ async function localeSuite(browser, device) {
 
   // Every page in this locale: <html lang> and hreflang alternates to the same page.
   const { context, page, errors } = await newContext(browser, device)
-  const pages = ['/', '/work/team-of-teams/', '/management/', '/about/']
+  const pages = ['/', '/work/taxme/', '/management/', '/about/']
   for (const p of pages) {
     await page.goto(url(p), { waitUntil: 'networkidle' })
     const head = await page.evaluate(() => ({
@@ -913,7 +913,7 @@ async function localeSuite(browser, device) {
     ])
     titles[l] = {
       '/': hm.title,
-      '/work/team-of-teams/': h.cards['team-of-teams'].title,
+      '/work/taxme/': h.cards['taxme'].title,
       '/management/': m.title,
       '/about/': a.title,
     }
@@ -1067,7 +1067,7 @@ async function motionSuite(browser, device) {
     }
     requestAnimationFrame(tick)
   })
-  await page.goto(url('/work/team-of-teams/'), { waitUntil: 'networkidle' })
+  await page.goto(url('/work/taxme/'), { waitUntil: 'networkidle' })
   await wait(page, 600)
   const { deal: DEAL } = await load('src/motion/tokens.ts')
   const deal = await page.evaluate(

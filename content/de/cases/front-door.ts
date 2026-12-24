@@ -148,6 +148,6 @@ export const frontDoor: CaseStudy = {
         'Wir haben mit zu wenigen Menschen getestet, die selten und unter Druck umziehen: ältere Menschen, Menschen in Trennung, Menschen mit einer Beistandschaft. Sie zeigten sich spät, erst während des Rollouts, und erzwangen eine Überarbeitung des Schritts «Wer zieht mit dir um?». Nächstes Mal würde ich ab der ersten Runde nach Lebenssituationen rekrutieren, nicht nach Demografie. Und ich würde den Feedbackkanal für das Schalterpersonal am ersten Tag des Pilots öffnen, nicht in der sechsten Woche.',
       ],
     },
-    next: { label: 'Weiter', title: 'Nächstes Projekt', card: 'team-of-teams' },
+    next: { label: 'Weiter', title: 'Nächstes Projekt', card: 'taxme' },
   },
 }
