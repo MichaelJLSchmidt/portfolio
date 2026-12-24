@@ -15,14 +15,7 @@ const flag = (name) =>
     .slice(1)
     .join('=')
 const motion = flag('motion') ?? 'full'
-const paths = [
-  '/',
-  '/work/taxme/',
-  '/work/shared-foundations/',
-  '/work/front-door/',
-  '/about/',
-  '/missing-page/',
-]
+const paths = ['/', '/work/taxme/', '/work/shared-foundations/', '/work/front-door/', '/about/', '/missing-page/']
 
 const browser = await chromium.launch()
 const context = await browser.newContext({ reducedMotion: motion === 'reduced' ? 'reduce' : 'no-preference' })

@@ -358,10 +358,7 @@ async function tableSuite(browser, device) {
       (await page.locator('header [data-slot-mode="back"]').textContent()).includes(site.header.back),
   )
   check('play: title announced', (await live(page)).includes(cardTitle('taxme')))
-  check(
-    'play: ghost in the open slot',
-    (await page.locator('.hand-card[data-play="taxme"] .hand-ghost').count()) === 1,
-  )
+  check('play: ghost in the open slot', (await page.locator('.hand-card[data-play="taxme"] .hand-ghost').count()) === 1)
   const ember = await regionColour(page, sky)
   check('play: field is the card colour (ember)', ember[0] > ember[1] + 10 && ember[0] > ember[2] + 10, `${ember}`)
 
