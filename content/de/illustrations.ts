@@ -106,23 +106,23 @@ export const illustrations: IllustrationCopy = {
     },
   },
   AudienceCards: {
-    title: 'Sechs Zielgruppen, ein Formular',
+    title: 'Sechs Zielgruppen, eine Steuererklärung',
     description: 'Sechs gleich grosse Karten, je eine pro Zielgruppe. Alle führen zum selben Formular in der Mitte.',
     groups: [
-      { name: 'Studierende', note: 'Kurzes Formular' },
-      { name: 'Einzelpersonen', note: 'Einfache Situation' },
-      { name: 'Familien', note: 'Mehr Angaben' },
+      { name: 'Studierende', note: 'Kaum Steuerwissen' },
+      { name: 'Einzelpersonen', note: 'Keine Immobilien' },
+      { name: 'Familien', note: 'Zum Teil mit Immobilien' },
       { name: 'Pensionierte', note: 'Digital teils weniger geübt' },
-      { name: 'Selbstständige', note: 'Eigene Firma' },
-      { name: 'Fachleute', note: 'Wollen Tempo' },
+      { name: 'Selbstständige', note: 'Oft mit Treuhänder' },
+      { name: 'Treuhänder', note: 'Kennen das Tool, wollen Tempo' },
     ],
-    shared: 'Ein Formular',
+    shared: 'Eine Steuererklärung',
   },
   SignoffPath: {
     title: 'Der Weg eines Entscheids, vorher und nachher',
     description:
       'Fünf Rollen als Bahnen. Vorher geht ein Entscheid nach der Abnahme zurück in eine zweite Runde. Nachher nehmen die ersten drei Rollen gemeinsam ab, die zweite Runde fällt weg.',
-    lanes: ['Business Analyse', 'UX', 'Abnahme', 'Product Owner', 'Test'],
+    lanes: ['Business Analyse', 'UX', 'Kommunikation', 'Product Owner', 'Test'],
     labels: { before: 'Vorher', after: 'Nachher', again: 'Zweite Runde', joint: 'Gemeinsam' },
   },
   NavigationCompare: {

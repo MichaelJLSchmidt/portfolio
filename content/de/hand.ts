@@ -13,21 +13,21 @@ export const hand: HandContent = {
   order,
   identity,
   railLabel: {
-    'team-of-teams': 'Team',
+    taxme: 'TaxMe',
     'shared-foundations': 'Plattform',
     'front-door': 'Service',
     management: 'Führung',
   } satisfies Record<HandCardId, string>,
   cards: {
-    'team-of-teams': {
-      title: 'Das Team aufbauen',
-      type: 'Teamaufbau',
-      year: '2021–2025',
-      inspect: 'Von zwei Designern zu einem Team von fünf, mit einer Anlaufstelle und einem Karrieremodell.',
-      tapLine: 'Die erste neue Stelle: Research, nicht Design.',
+    taxme: {
+      title: 'UX verankert, wo UX als Rolle neu war',
+      type: 'TaxMe',
+      year: '2023–2026',
+      inspect: 'Die neue Steuererklärung für den Kanton Bern, von der Ausschreibung bis zur Übergabe des Leads.',
+      tapLine: 'Im Januar 2026 abgegeben: den Lead, nicht die Steuererklärung.',
       facts: [
-        { label: 'Team', value: '2 → 5 Personen' },
-        { label: 'Zeitraum', value: '2021–2025' },
+        { label: 'Rolle', value: 'UX Lead' },
+        { label: 'Zeitraum', value: '2023–2026' },
       ],
     },
     'shared-foundations': {

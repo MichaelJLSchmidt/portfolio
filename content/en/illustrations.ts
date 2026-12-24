@@ -104,23 +104,23 @@ export const illustrations: IllustrationCopy = {
     },
   },
   AudienceCards: {
-    title: 'Six audiences, one form',
+    title: 'Six audiences, one tax return',
     description: 'Six cards of the same size, one per audience. All of them lead to the same form in the middle.',
     groups: [
-      { name: 'Students', note: 'Short form' },
-      { name: 'Individuals', note: 'Simple situation' },
-      { name: 'Families', note: 'More to declare' },
+      { name: 'Students', note: 'Know little about taxes' },
+      { name: 'Individuals', note: 'No property' },
+      { name: 'Families', note: 'Some own property' },
       { name: 'Retirees', note: 'Some with less digital practice' },
-      { name: 'Self-employed', note: 'Own business' },
-      { name: 'Professionals', note: 'Want speed' },
+      { name: 'Self-employed', note: 'Often use a fiduciary' },
+      { name: 'Fiduciaries', note: 'Know the tool, want speed' },
     ],
-    shared: 'One form',
+    shared: 'One tax return',
   },
   SignoffPath: {
     title: 'The way of a decision, before and after',
     description:
       'Five roles as lanes. Before, a decision goes back into a second round after sign-off. After, the first three roles sign off together and the second round is gone.',
-    lanes: ['Business analysis', 'UX', 'Sign-off', 'Product owner', 'Testing'],
+    lanes: ['Business analysis', 'UX', 'Communications', 'Product owner', 'Testing'],
     labels: { before: 'Before', after: 'After', again: 'Second round', joint: 'Together' },
   },
   NavigationCompare: {
