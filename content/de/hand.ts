@@ -20,11 +20,11 @@ export const hand: HandContent = {
   } satisfies Record<HandCardId, string>,
   cards: {
     taxme: {
-      title: 'UX verankert, wo UX als Rolle neu war',
-      type: 'TaxMe',
+      title: 'TaxMe Redesign',
+      type: 'Steuererklärung',
       year: '2023–2026',
-      inspect: 'Die neue Steuererklärung für den Kanton Bern, von der Ausschreibung bis zur Übergabe des Leads.',
-      tapLine: 'Im Januar 2026 abgegeben: den Lead, nicht die Steuererklärung.',
+      inspect: 'UX Lead für die neue Steuererklärung des Kantons Bern, bis zur Übergabe im Januar 2026.',
+      tapLine: 'Das Projekt läuft weiter und ist noch nicht live.',
       facts: [
         { label: 'Rolle', value: 'UX Lead' },
         { label: 'Zeitraum', value: '2023–2026' },
