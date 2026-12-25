@@ -19,8 +19,8 @@ export const taxme: CaseStudy = {
     type: 'Web-Applikation, Projekt läuft, noch nicht live',
   },
   metrics: [
-    { value: '4,7', unit: 'von 5', label: 'Zufriedenheit in den Tests (CSAT, nicht repräsentativ)' },
-    { value: '~20', label: 'Testpersonen, vor allem kritische Nutzende' },
+    { value: '3,9', unit: 'von 5', label: 'Zufriedenheit in den Tests (CSAT, 18 Bewertungen, nicht repräsentativ)' },
+    { value: '19', label: 'Testpersonen in drei Usability Tests, April bis August 2025' },
     { value: '1–2', label: 'offene Entscheide pro Sprint, zu Beginn deutlich mehr (Schätzung)' },
   ],
   sections: {
@@ -99,7 +99,8 @@ export const taxme: CaseStudy = {
         {
           decision: 'Die Navigation zeigt nur den aktuellen Teil',
           chose: 'Ab der dritten Stufe ist nur noch das Unterformular sichtbar. Ein Klick führt zurück.',
-          tradeOff: 'Auf Mobile wurde die erste Variante in den Tests übersehen. Wir haben sie mehrmals überarbeitet.',
+          tradeOff:
+            'Im letzten Test haben 5 von 7 Personen die Navigation nicht sofort erkannt. Danach kamen 6 von 7 damit zurecht.',
           why: 'Baum und Breadcrumb scheiterten an den langen Seitentiteln.',
         },
         {
@@ -109,9 +110,10 @@ export const taxme: CaseStudy = {
           why: 'Der Styleguide ist für Informationsseiten gemacht, nicht für eine komplexe Web-Applikation.',
         },
         {
-          decision: 'Mit kritischen Nutzenden testen',
-          chose: 'Wir haben vor allem Leute eingeladen, die TaxMe in Umfragen kritisch beurteilt hatten.',
-          tradeOff: 'Die Ergebnisse sind nicht repräsentativ.',
+          decision: 'Testpersonen ohne Budget finden',
+          chose: 'Wir haben zufällig Leute aus der TaxMe-Umfrage kontaktiert, die damit einverstanden waren.',
+          tradeOff:
+            'Auf der Liste waren vor allem ältere, erfahrene Nutzende. Jüngere und Frauen haben wir teils im Bekanntenkreis gesucht.',
           why: 'Die Steuerverwaltung darf Testpersonen nicht bezahlen. Eine Rekrutierung über Anbieter ging darum nicht.',
         },
       ],
@@ -150,6 +152,7 @@ export const taxme: CaseStudy = {
       body: [],
       items: [
         'Pro Sprint blieben noch 1 bis 2 Entscheide offen. Zu Beginn waren nur 1 bis 2 rechtzeitig (Schätzung).',
+        '12 von 14 Testpersonen haben die Aufgaben zu Navigation und Grundstücken abgeschlossen.',
         'Der Grossteil der Deklaration war spezifiziert.',
         'Mein Mitarbeiter hat den Lead übernommen.',
       ],
