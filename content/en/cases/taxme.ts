@@ -19,8 +19,8 @@ export const taxme: CaseStudy = {
     type: 'Web application, project ongoing, not live yet',
   },
   metrics: [
-    { value: '4.7', unit: 'out of 5', label: 'Satisfaction in the tests (CSAT, not representative)' },
-    { value: '~20', label: 'Test participants, mostly critical users' },
+    { value: '3.9', unit: 'out of 5', label: 'Satisfaction in the tests (CSAT, 18 ratings, not representative)' },
+    { value: '19', label: 'Participants in three usability tests, April to August 2025' },
     { value: '1–2', label: 'Open decisions per sprint, at first far more (estimate)' },
   ],
   sections: {
@@ -97,7 +97,8 @@ export const taxme: CaseStudy = {
         {
           decision: 'The navigation shows only the current part',
           chose: 'From the third level on, only the subform is visible. One click leads back.',
-          tradeOff: 'On mobile, the first version was overlooked in the tests. We reworked it several times.',
+          tradeOff:
+            'In the last test, 5 of 7 people did not spot the navigation right away. After that, 6 of 7 managed well with it.',
           why: 'The tree and the breadcrumb failed because of the long page titles.',
         },
         {
@@ -107,9 +108,10 @@ export const taxme: CaseStudy = {
           why: 'The style guide is made for information pages, not for a complex web application.',
         },
         {
-          decision: 'Testing with critical users',
-          chose: 'We mainly invited people who had rated TaxMe critically in surveys.',
-          tradeOff: 'The results are not representative.',
+          decision: 'Finding test participants without a budget',
+          chose: 'We contacted random people from the TaxMe survey who had agreed to it.',
+          tradeOff:
+            'The list was mostly older, experienced users. We found some of the younger people and women among acquaintances.',
           why: 'The tax administration is not allowed to pay test participants. Recruiting through a provider was therefore not possible.',
         },
       ],
@@ -148,6 +150,7 @@ export const taxme: CaseStudy = {
       body: [],
       items: [
         'Only 1 to 2 decisions per sprint remained open. At first, only 1 to 2 were made in time (estimate).',
+        '12 of 14 participants completed the tasks on navigation and properties.',
         'Most of the tax return was specified.',
         'My team member took over the lead.',
       ],
